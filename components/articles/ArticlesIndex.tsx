@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: 'ITに詳しい社員が辞めるときの引き継ぎチェックリスト',
+    description: '管理者アカウント、ドメイン、契約と請求、パソコン、ネットワーク機器、日々の作業の6つの項目のチェックリストと、退職日から逆算した進め方、後任がいない場合の選び方をまとめました。',
+    href: '/articles/it-handover-when-staff-leaves',
+    published: '2026-11-23',
+    tag: '情シス代行'
+  },
+  {
     title: 'info@などの共有メールアドレスを複数人で管理する方法',
     description: 'パスワードを回し合う運用の問題、Microsoft 365の共有メールボックスとGoogleグループの共同トレイの比べ方、切り替えの5つの手順、二重返信を防ぐルールをまとめました。',
     href: '/articles/shared-mailbox-info-address',

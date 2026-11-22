@@ -164,7 +164,7 @@
   </url>
   <url>
     <loc>https://www.arcle.net/articles</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -261,6 +261,12 @@
   <url>
     <loc>https://www.arcle.net/articles/shared-mailbox-info-address</loc>
     <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.arcle.net/articles/it-handover-when-staff-leaves</loc>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
