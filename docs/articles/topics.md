@@ -25,15 +25,16 @@
 
 （未記入）
 
+### security-action-declaration
+
+（未記入）
+
 ## 未着手
 
 情シス代行（愛知・東海の地域の依頼）を優先する方針（2026-11-05）。当面は情シス代行を2本に1本以上の割合で並べる。
 
 | slug | タグ | 仮タイトル（地域名なし） | 狙う検索語 |
 |---|---|---|---|
-| security-action-declaration | 情シス代行 | SECURITY ACTIONの自己宣言のしかたと使いどころ | SECURITY ACTION 宣言 方法 / 二つ星 要件 |
-| power-bi-sharing-license | データ活用 | Power BIのレポートを社内で共有する方法と必要なライセンス | Power BI 共有 ライセンス / Power BI Pro 必要 |
-| office-network-slow-troubleshooting | 情シス代行 | 社内のネットが遅い・つながらないときの切り分け | 会社 ネット 遅い 原因 / 社内 Wi-Fi つながらない 業者 |
 | m365-phishing-settings | 情シス代行 | Microsoft 365で不審なメールを減らす設定 | Microsoft 365 迷惑メール 設定 / フィッシング 対策 設定 |
 | google-business-profile-owner-transfer | Web制作 | Googleビジネスプロフィールのオーナー権限を取り戻す方法 | Googleビジネスプロフィール オーナー 変更 / 前の業者 権限 |
 | nas-cloud-backup-sme | 情シス代行 | 社内NASのデータをクラウドにもバックアップする方法 | NAS バックアップ クラウド / 3-2-1 バックアップ |
@@ -57,6 +58,8 @@
 | website-security-basics | Web制作 | ホームページのセキュリティ対策の基本 | ホームページ 改ざん 対策 / WordPress セキュリティ |
 | google-workspace-vs-microsoft-365 | 情シス代行 | Google WorkspaceとMicrosoft 365の比較 | Google Workspace Microsoft 365 比較 / 中小企業 |
 | genai-data-protection-settings | 生成AI | ChatGPTに入力した情報を学習させない設定 | ChatGPT 学習させない 設定 / 法人 情報漏えい（上位が大手・公式のため後回し 2026-11-23） |
+| power-bi-sharing-license | データ活用 | Power BIのレポートを社内で共有する方法と必要なライセンス | Power BI 共有 ライセンス / Power BI Pro 必要（上位が大手・公式のため後回し 2026-11-26） |
+| office-network-slow-troubleshooting | 情シス代行 | 社内のネットが遅い・つながらないときの切り分け | 会社 ネット 遅い 原因 / 社内 Wi-Fi つながらない 業者（上位が大手・公式のため後回し 2026-11-26） |
 
 ## 公開済み
 
@@ -72,3 +75,4 @@
 | pc-replacement-steps-sme | 情シス代行 | 会社のパソコンを入れ替えるときの段取り（データ移行・設定・廃棄） | 2026-11-16 |
 | shared-mailbox-info-address | 情シス代行 | info@などの共有メールアドレスを複数人で管理する方法 | 2026-11-19 |
 | it-handover-when-staff-leaves | 情シス代行 | ITに詳しい社員が辞めるときの引き継ぎチェックリスト | 2026-11-23 |
+| security-action-declaration | 情シス代行 | SECURITY ACTIONの自己宣言のしかたと使いどころ | 2026-11-26 |

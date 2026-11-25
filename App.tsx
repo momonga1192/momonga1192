@@ -24,6 +24,7 @@ import ArticleJosysCostVsInHouse from './components/articles/ArticleJosysCostVsI
 import ArticlePcReplacementSteps from './components/articles/ArticlePcReplacementSteps';
 import ArticleSharedMailbox from './components/articles/ArticleSharedMailbox';
 import ArticleItHandover from './components/articles/ArticleItHandover';
+import ArticleSecurityAction from './components/articles/ArticleSecurityAction';
 import WorksIndex from './components/works/WorksIndex';
 import WorkDetail from './components/works/WorkDetail';
 import HomeComic from './components/next/HomeComic';
@@ -123,6 +124,7 @@ export const AppContent: React.FC = () => (
         <Route path="/articles/pc-replacement-steps-sme" element={<ArticlePcReplacementSteps />} />
         <Route path="/articles/shared-mailbox-info-address" element={<ArticleSharedMailbox />} />
         <Route path="/articles/it-handover-when-staff-leaves" element={<ArticleItHandover />} />
+        <Route path="/articles/security-action-declaration" element={<ArticleSecurityAction />} />
         <Route path="/works" element={<WorksIndex />} />
         <Route path="/works/:slug" element={<WorkDetail />} />
         <Route path="/lp/josys-rescue" element={<JosysRescue />} />

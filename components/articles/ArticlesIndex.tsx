@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: 'SECURITY ACTIONの自己宣言のしかたと使いどころ',
+    description: '一つ星と二つ星の違い、GビズIDの取得から申し込みまでの5つの手順、自社診断と基本方針の準備、補助金での使いどころ、宣言したあとにすることをまとめました。',
+    href: '/articles/security-action-declaration',
+    published: '2026-11-26',
+    tag: '情シス代行'
+  },
+  {
     title: 'ITに詳しい社員が辞めるときの引き継ぎチェックリスト',
     description: '管理者アカウント、ドメイン、契約と請求、パソコン、ネットワーク機器、日々の作業の6つの項目のチェックリストと、退職日から逆算した進め方、後任がいない場合の選び方をまとめました。',
     href: '/articles/it-handover-when-staff-leaves',
