@@ -25,6 +25,7 @@ import ArticlePcReplacementSteps from './components/articles/ArticlePcReplacemen
 import ArticleSharedMailbox from './components/articles/ArticleSharedMailbox';
 import ArticleItHandover from './components/articles/ArticleItHandover';
 import ArticleSecurityAction from './components/articles/ArticleSecurityAction';
+import ArticleM365PhishingSettings from './components/articles/ArticleM365PhishingSettings';
 import WorksIndex from './components/works/WorksIndex';
 import WorkDetail from './components/works/WorkDetail';
 import HomeComic from './components/next/HomeComic';
@@ -125,6 +126,7 @@ export const AppContent: React.FC = () => (
         <Route path="/articles/shared-mailbox-info-address" element={<ArticleSharedMailbox />} />
         <Route path="/articles/it-handover-when-staff-leaves" element={<ArticleItHandover />} />
         <Route path="/articles/security-action-declaration" element={<ArticleSecurityAction />} />
+        <Route path="/articles/m365-phishing-settings" element={<ArticleM365PhishingSettings />} />
         <Route path="/works" element={<WorksIndex />} />
         <Route path="/works/:slug" element={<WorkDetail />} />
         <Route path="/lp/josys-rescue" element={<JosysRescue />} />

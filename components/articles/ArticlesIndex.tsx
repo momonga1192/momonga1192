@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: 'Microsoft 365で不審なメールを減らす設定',
+    description: '最初から入っている迷惑メール対策の中身、事前設定のセキュリティポリシー、外部の表示、報告ボタン、SPF・DKIM・DMARCまでの6つの手順と、誤判定の直し方、社員に伝えるルールをまとめました。',
+    href: '/articles/m365-phishing-settings',
+    published: '2026-11-30',
+    tag: '情シス代行'
+  },
+  {
     title: 'SECURITY ACTIONの自己宣言のしかたと使いどころ',
     description: '一つ星と二つ星の違い、GビズIDの取得から申し込みまでの5つの手順、自社診断と基本方針の準備、補助金での使いどころ、宣言したあとにすることをまとめました。',
     href: '/articles/security-action-declaration',

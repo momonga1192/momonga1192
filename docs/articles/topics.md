@@ -35,7 +35,6 @@
 
 | slug | タグ | 仮タイトル（地域名なし） | 狙う検索語 |
 |---|---|---|---|
-| m365-phishing-settings | 情シス代行 | Microsoft 365で不審なメールを減らす設定 | Microsoft 365 迷惑メール 設定 / フィッシング 対策 設定 |
 | google-business-profile-owner-transfer | Web制作 | Googleビジネスプロフィールのオーナー権限を取り戻す方法 | Googleビジネスプロフィール オーナー 変更 / 前の業者 権限 |
 | nas-cloud-backup-sme | 情シス代行 | 社内NASのデータをクラウドにもバックアップする方法 | NAS バックアップ クラウド / 3-2-1 バックアップ |
 | ransomware-first-response-sme | 情シス代行 | ランサムウェアに感染したかもしれないときの初動 | ランサムウェア 感染 対応 中小企業 / 初動 チェックリスト |
@@ -76,3 +75,4 @@
 | shared-mailbox-info-address | 情シス代行 | info@などの共有メールアドレスを複数人で管理する方法 | 2026-11-19 |
 | it-handover-when-staff-leaves | 情シス代行 | ITに詳しい社員が辞めるときの引き継ぎチェックリスト | 2026-11-23 |
 | security-action-declaration | 情シス代行 | SECURITY ACTIONの自己宣言のしかたと使いどころ | 2026-11-26 |
+| m365-phishing-settings | 情シス代行 | Microsoft 365で不審なメールを減らす設定 | 2026-11-30 |
