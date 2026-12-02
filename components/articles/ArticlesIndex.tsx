@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: 'Googleビジネスプロフィールのオーナー権限を取り戻す方法',
+    description: 'オーナー・メインのオーナー・管理者の違い、今の状態の確かめ方、前の業者に頼む5つの手順、連絡が取れないときのオーナー権限のリクエスト、取り戻したあとのチェックリストをまとめました。',
+    href: '/articles/google-business-profile-owner-transfer',
+    published: '2026-12-03',
+    tag: 'Web制作'
+  },
+  {
     title: 'Microsoft 365で不審なメールを減らす設定',
     description: '最初から入っている迷惑メール対策の中身、事前設定のセキュリティポリシー、外部の表示、報告ボタン、SPF・DKIM・DMARCまでの6つの手順と、誤判定の直し方、社員に伝えるルールをまとめました。',
     href: '/articles/m365-phishing-settings',

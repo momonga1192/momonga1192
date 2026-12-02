@@ -164,7 +164,7 @@
   </url>
   <url>
     <loc>https://www.arcle.net/articles</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -279,6 +279,12 @@
   <url>
     <loc>https://www.arcle.net/articles/m365-phishing-settings</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.arcle.net/articles/google-business-profile-owner-transfer</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -35,9 +35,6 @@
 
 | slug | タグ | 仮タイトル（地域名なし） | 狙う検索語 |
 |---|---|---|---|
-| google-business-profile-owner-transfer | Web制作 | Googleビジネスプロフィールのオーナー権限を取り戻す方法 | Googleビジネスプロフィール オーナー 変更 / 前の業者 権限 |
-| nas-cloud-backup-sme | 情シス代行 | 社内NASのデータをクラウドにもバックアップする方法 | NAS バックアップ クラウド / 3-2-1 バックアップ |
-| ransomware-first-response-sme | 情シス代行 | ランサムウェアに感染したかもしれないときの初動 | ランサムウェア 感染 対応 中小企業 / 初動 チェックリスト |
 | custom-gpts-internal-share | 生成AI | 社内用のGPTsを作って共有する手順 | GPTs 作り方 社内 / GPTs 共有 範囲 |
 | it-asset-inventory-sme | 情シス代行 | IT資産管理台帳の作り方 | IT資産管理 台帳 / エクセル テンプレート 項目 |
 | office-wifi-security | 情シス代行 | 社内Wi-Fiのセキュリティ設定 | 社内Wi-Fi セキュリティ / ゲストWi-Fi 分ける |
@@ -59,6 +56,8 @@
 | genai-data-protection-settings | 生成AI | ChatGPTに入力した情報を学習させない設定 | ChatGPT 学習させない 設定 / 法人 情報漏えい（上位が大手・公式のため後回し 2026-11-23） |
 | power-bi-sharing-license | データ活用 | Power BIのレポートを社内で共有する方法と必要なライセンス | Power BI 共有 ライセンス / Power BI Pro 必要（上位が大手・公式のため後回し 2026-11-26） |
 | office-network-slow-troubleshooting | 情シス代行 | 社内のネットが遅い・つながらないときの切り分け | 会社 ネット 遅い 原因 / 社内 Wi-Fi つながらない 業者（上位が大手・公式のため後回し 2026-11-26） |
+| nas-cloud-backup-sme | 情シス代行 | 社内NASのデータをクラウドにもバックアップする方法 | NAS バックアップ クラウド / 3-2-1 バックアップ（上位が大手・公式のため後回し 2026-12-03） |
+| ransomware-first-response-sme | 情シス代行 | ランサムウェアに感染したかもしれないときの初動 | ランサムウェア 感染 対応 中小企業 / 初動 チェックリスト（上位が大手・公式のため後回し 2026-12-03） |
 
 ## 公開済み
 
@@ -76,3 +75,4 @@
 | it-handover-when-staff-leaves | 情シス代行 | ITに詳しい社員が辞めるときの引き継ぎチェックリスト | 2026-11-23 |
 | security-action-declaration | 情シス代行 | SECURITY ACTIONの自己宣言のしかたと使いどころ | 2026-11-26 |
 | m365-phishing-settings | 情シス代行 | Microsoft 365で不審なメールを減らす設定 | 2026-11-30 |
+| google-business-profile-owner-transfer | Web制作 | Googleビジネスプロフィールのオーナー権限を取り戻す方法 | 2026-12-03 |
