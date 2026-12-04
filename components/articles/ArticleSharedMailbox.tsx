@@ -7,6 +7,7 @@ import { ac, promoHeroSrc } from './articleComic';
 import ArticleWorks from '../works/ArticleWorks';
 import ArticleToc from './ArticleToc';
 import ArticleSummary from './ArticleSummary';
+import ArticleTopCta from './ArticleTopCta';
 import ArticleSources from './ArticleSources';
 
 const title = '共有メールボックスの使い方｜info@を複数人で管理する5つの手順';
@@ -65,6 +66,7 @@ const ArticleSharedMailbox: React.FC = () => {
             <time dateTime={modified} className={ac.dateJa}>更新日 {modified}</time>
           </div>
           <ArticleSummary service="josys">info@などの共有アドレスは、1つのIDとパスワードを回し合うのではなく、各自のアカウントから開ける仕組みで管理します。Microsoft 365なら共有メールボックス、Google Workspaceならグループの共同トレイが使えます。切り替えは、今の使い方の洗い出しから古いパスワードの変更までの5つの手順で進めます。あわせて、誰が返信するかと、対応済みの印の付け方を決めておきます。</ArticleSummary>
+          <ArticleTopCta service="josys">共有メールボックスへの切り替えや、メンバーの追加・削除を任せたい方は、Arcleの情シス代行にご相談ください。初回のご相談は無料です。</ArticleTopCta>
           <p className="text-[#30343F] leading-[2] mb-8">ホームページに載せているinfo@のようなアドレスを、複数の社員で見ている会社は多いはずです。よくあるのが、そのアドレスのIDとパスワードを全員で使い回す運用です。手軽な反面、誰が返信したか分からない、辞めた人も読めるといった問題が残ります。この記事では、IT担当者がいない会社向けに、管理方法の比べ方、切り替えの5つの手順、運用のルールを整理します。</p>
 
           <ArticleToc service="josys" items={[{"id":"sec-1","label":"パスワードを回し合う運用で起きること"},{"id":"sec-2","label":"共有アドレスを複数人で使う方法の比べ方"},{"id":"sec-3","label":"Microsoft 365で共有メールボックスに切り替える5つの手順"},{"id":"sec-4","label":"Google Workspaceの会社は共同トレイを使う"},{"id":"sec-5","label":"対応漏れと二重返信を防ぐ運用ルール"},{"id":"sec-6","label":"人が入れ替わるときにすること"},{"id":"sec-7","label":"まとめ：各自のアカウントから開き、印で対応を分ける"},{"id":"faq","label":"よくある質問"}]}/>
@@ -129,7 +131,7 @@ const ArticleSharedMailbox: React.FC = () => {
           <h3 className={subheading}>手順5：古いパスワードを変えて、回し合いを終わらせる</h3>
           <p className={paragraph}>見落としやすいのがこの手順です。Microsoftの案内では、パスワードを変えずに変換すると、元のIDとパスワードが変換後も使えるままになります。問い合わせフォームや複合機がこのパスワードで送信している場合は、先に設定を変えます。</p>
           <p className={paragraph}>共有メールボックスのサインインは常にブロックしておくよう案内されています（新しく作った場合は最初からブロック済み）。変換した場合は、パスワードを誰にも知らせない値に変え、サインインのブロックを確かめてから、各端末の古い設定を消してもらいます。</p>
-          <div className={ac.promo}>
+          <div data-cta="mid" className={ac.promo}>
             <img src={promoHeroSrc} alt="" className={ac.promoHero} loading="lazy" />
             <span aria-hidden="true" className={ac.promoLabel}>ARCLE TIP!</span>
             <p className={ac.promoTitle}>共有アドレスの切り替えを任せたい方へ</p>
@@ -192,7 +194,7 @@ const ArticleSharedMailbox: React.FC = () => {
             { label: "Google Workspace 管理者ヘルプ「共有受信トレイを作成する」", url: "https://knowledge.workspace.google.com/admin/users/create-a-shared-inbox?hl=ja" }
           ]}/>
           <ArticleWorks service="josys"/>
-    <section className={ac.related}>
+    <section data-cta="related" className={ac.related}>
             <h2 className={ac.h2Flat.josys}>関連記事</h2>
             <div className="space-y-3">
               <a href="/articles/retired-employee-m365-account" className={ac.relatedLink}>退職者のMicrosoft 365アカウントの止め方とデータの引き継ぎ</a>
@@ -200,7 +202,7 @@ const ArticleSharedMailbox: React.FC = () => {
               <a href="/articles" className={ac.allLink}>記事一覧を見る</a>
             </div>
           </section>
-          <section className={ac.svcBox.josys}>
+          <section data-cta="bottom" className={ac.svcBox.josys}>
             <h2 className={ac.svcTitle}>関連サービス</h2>
             <a href={service.href} className={ac.svcBtn}>{service.name}を詳しく見る<ArrowRight className="w-4 h-4" aria-hidden="true" /></a>
           </section>

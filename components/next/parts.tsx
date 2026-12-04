@@ -194,7 +194,7 @@ export const ContactCta: React.FC<{ title?: React.ReactNode; body?: string; href
   body = 'いまの困りごとをお聞きして、やるべきことの順番から一緒に整理します。ご相談・お見積りは無料です。',
   href = '/contact'
 }) => (
-  <section data-hide-banner className="py-20 md:py-28 comic-dots bg-[#FAF3E0] overflow-x-clip">
+  <section data-hide-banner data-cta="contact_cta" className="py-20 md:py-28 comic-dots bg-[#FAF3E0] overflow-x-clip">
     <div className="max-w-6xl mx-auto px-4 sm:px-5">
       <div className="pop-reveal relative grid md:grid-cols-[1.45fr_1fr] items-end comic-rays [--ray-a:#3B6FE0] [--ray-b:#4A7DEA] text-white border-[4px] border-[#111] shadow-[10px_10px_0_#111]">
         <Caption className="absolute z-20 -top-4 left-5 -rotate-2">困ったときは、呼んでください！</Caption>

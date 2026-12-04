@@ -7,6 +7,7 @@ import Mieruka from './components/lp/Mieruka';
 import HajimeteAI from './components/lp/HajimeteAI';
 import WebMadoguchi from './components/lp/WebMadoguchi';
 import ArticlesIndex from './components/articles/ArticlesIndex';
+import TrackArticleReading from './components/articles/TrackArticleReading';
 import ArticleJosysGuide from './components/articles/ArticleJosysGuide';
 import ArticleBIToolChoice from './components/articles/ArticleBIToolChoice';
 import ArticleChatGPTPolicy from './components/articles/ArticleChatGPTPolicy';
@@ -91,6 +92,7 @@ export const AppContent: React.FC = () => (
     </a>
     <ScrollToTop />
     <TrackPageView />
+    <TrackArticleReading />
     <PopMotion />
     <NextHeader />
     <main id="main-content">
