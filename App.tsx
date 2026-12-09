@@ -28,6 +28,7 @@ import ArticleItHandover from './components/articles/ArticleItHandover';
 import ArticleSecurityAction from './components/articles/ArticleSecurityAction';
 import ArticleM365PhishingSettings from './components/articles/ArticleM365PhishingSettings';
 import ArticleGoogleBusinessProfileOwner from './components/articles/ArticleGoogleBusinessProfileOwner';
+import ArticleItAssetInventory from './components/articles/ArticleItAssetInventory';
 import WorksIndex from './components/works/WorksIndex';
 import WorkDetail from './components/works/WorkDetail';
 import HomeComic from './components/next/HomeComic';
@@ -131,6 +132,7 @@ export const AppContent: React.FC = () => (
         <Route path="/articles/security-action-declaration" element={<ArticleSecurityAction />} />
         <Route path="/articles/m365-phishing-settings" element={<ArticleM365PhishingSettings />} />
         <Route path="/articles/google-business-profile-owner-transfer" element={<ArticleGoogleBusinessProfileOwner />} />
+        <Route path="/articles/it-asset-inventory-sme" element={<ArticleItAssetInventory />} />
         <Route path="/works" element={<WorksIndex />} />
         <Route path="/works/:slug" element={<WorkDetail />} />
         <Route path="/lp/josys-rescue" element={<JosysRescue />} />

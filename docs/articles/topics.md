@@ -35,8 +35,6 @@
 
 | slug | タグ | 仮タイトル（地域名なし） | 狙う検索語 |
 |---|---|---|---|
-| custom-gpts-internal-share | 生成AI | 社内用のGPTsを作って共有する手順 | GPTs 作り方 社内 / GPTs 共有 範囲 |
-| it-asset-inventory-sme | 情シス代行 | IT資産管理台帳の作り方 | IT資産管理 台帳 / エクセル テンプレート 項目 |
 | office-wifi-security | 情シス代行 | 社内Wi-Fiのセキュリティ設定 | 社内Wi-Fi セキュリティ / ゲストWi-Fi 分ける |
 | kintone-vs-excel | データ活用 | kintoneとExcelの使い分け | kintone Excel 違い / kintone 移行 判断 |
 | domain-ownership-check | Web制作 | 自社ドメインの名義と更新先を確かめる方法 | ドメイン 名義 確認 / ドメイン 移管 制作会社 |
@@ -58,6 +56,7 @@
 | office-network-slow-troubleshooting | 情シス代行 | 社内のネットが遅い・つながらないときの切り分け | 会社 ネット 遅い 原因 / 社内 Wi-Fi つながらない 業者（上位が大手・公式のため後回し 2026-11-26） |
 | nas-cloud-backup-sme | 情シス代行 | 社内NASのデータをクラウドにもバックアップする方法 | NAS バックアップ クラウド / 3-2-1 バックアップ（上位が大手・公式のため後回し 2026-12-03） |
 | ransomware-first-response-sme | 情シス代行 | ランサムウェアに感染したかもしれないときの初動 | ランサムウェア 感染 対応 中小企業 / 初動 チェックリスト（上位が大手・公式のため後回し 2026-12-03） |
+| custom-gpts-internal-share | 生成AI | 社内用のGPTsを作って共有する手順 | GPTs 作り方 社内 / GPTs 共有 範囲（OpenAIがカスタムGPTの提供終了とプラグインへの移行を案内しているため後回し 2026-12-10。テーマの見直しが必要） |
 
 ## 公開済み
 
@@ -76,3 +75,4 @@
 | security-action-declaration | 情シス代行 | SECURITY ACTIONの自己宣言のしかたと使いどころ | 2026-11-26 |
 | m365-phishing-settings | 情シス代行 | Microsoft 365で不審なメールを減らす設定 | 2026-11-30 |
 | google-business-profile-owner-transfer | Web制作 | Googleビジネスプロフィールのオーナー権限を取り戻す方法 | 2026-12-03 |
+| it-asset-inventory-sme | 情シス代行 | IT資産管理台帳の作り方（少人数の会社向け） | 2026-12-10 |

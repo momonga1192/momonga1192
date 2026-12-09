@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: 'IT資産管理台帳の作り方（少人数の会社向け）',
+    description: '端末・ネットワーク機器・クラウドサービス・ドメインと管理者の4つのシートの項目例、Excelで作る5つの手順、Microsoft 365・Google Workspaceとの突き合わせ、更新のルールをまとめました。',
+    href: '/articles/it-asset-inventory-sme',
+    published: '2026-12-10',
+    tag: '情シス代行'
+  },
+  {
     title: 'Googleビジネスプロフィールのオーナー権限を取り戻す方法',
     description: 'オーナー・メインのオーナー・管理者の違い、今の状態の確かめ方、前の業者に頼む5つの手順、連絡が取れないときのオーナー権限のリクエスト、取り戻したあとのチェックリストをまとめました。',
     href: '/articles/google-business-profile-owner-transfer',
