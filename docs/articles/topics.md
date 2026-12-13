@@ -35,7 +35,6 @@
 
 | slug | タグ | 仮タイトル（地域名なし） | 狙う検索語 |
 |---|---|---|---|
-| office-wifi-security | 情シス代行 | 社内Wi-Fiのセキュリティ設定 | 社内Wi-Fi セキュリティ / ゲストWi-Fi 分ける |
 | kintone-vs-excel | データ活用 | kintoneとExcelの使い分け | kintone Excel 違い / kintone 移行 判断 |
 | domain-ownership-check | Web制作 | 自社ドメインの名義と更新先を確かめる方法 | ドメイン 名義 確認 / ドメイン 移管 制作会社 |
 | genai-excel-formulas | 生成AI | 生成AIにExcelの関数やマクロを作ってもらうコツ | ChatGPT Excel 関数 作成 / マクロ 生成AI |
@@ -76,3 +75,4 @@
 | m365-phishing-settings | 情シス代行 | Microsoft 365で不審なメールを減らす設定 | 2026-11-30 |
 | google-business-profile-owner-transfer | Web制作 | Googleビジネスプロフィールのオーナー権限を取り戻す方法 | 2026-12-03 |
 | it-asset-inventory-sme | 情シス代行 | IT資産管理台帳の作り方（少人数の会社向け） | 2026-12-10 |
+| office-wifi-security | 情シス代行 | 社内Wi-Fiのセキュリティ設定（少人数の会社向け） | 2026-12-14 |

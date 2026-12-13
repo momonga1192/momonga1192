@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: '社内Wi-Fiのセキュリティ設定（少人数の会社向け）',
+    description: '暗号化方式、Wi-Fiと管理画面のパスワード、ファームウェア、サポート期限、使っていない機能、来客用Wi-Fiの分け方の7項目の点検表と、退職者が出たときの見直しをまとめました。',
+    href: '/articles/office-wifi-security',
+    published: '2026-12-14',
+    tag: '情シス代行'
+  },
+  {
     title: 'IT資産管理台帳の作り方（少人数の会社向け）',
     description: '端末・ネットワーク機器・クラウドサービス・ドメインと管理者の4つのシートの項目例、Excelで作る5つの手順、Microsoft 365・Google Workspaceとの突き合わせ、更新のルールをまとめました。',
     href: '/articles/it-asset-inventory-sme',
