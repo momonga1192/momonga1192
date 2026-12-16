@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: 'kintoneとExcelの使い分け（移行の判断のしかた）',
+    description: 'kintoneとExcelの違い、Microsoft 365の共同編集で足りる場面、kintoneへ移すかを決める5つの目安、料金とコースの選び方、Excelの表を読み込む前の準備と上限、移したあともExcelを使う場面をまとめました。',
+    href: '/articles/kintone-vs-excel',
+    published: '2026-12-17',
+    tag: 'データ活用'
+  },
+  {
     title: '社内Wi-Fiのセキュリティ設定（少人数の会社向け）',
     description: '暗号化方式、Wi-Fiと管理画面のパスワード、ファームウェア、サポート期限、使っていない機能、来客用Wi-Fiの分け方の7項目の点検表と、退職者が出たときの見直しをまとめました。',
     href: '/articles/office-wifi-security',

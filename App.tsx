@@ -30,6 +30,7 @@ import ArticleM365PhishingSettings from './components/articles/ArticleM365Phishi
 import ArticleGoogleBusinessProfileOwner from './components/articles/ArticleGoogleBusinessProfileOwner';
 import ArticleItAssetInventory from './components/articles/ArticleItAssetInventory';
 import ArticleOfficeWifiSecurity from './components/articles/ArticleOfficeWifiSecurity';
+import ArticleKintoneVsExcel from './components/articles/ArticleKintoneVsExcel';
 import WorksIndex from './components/works/WorksIndex';
 import WorkDetail from './components/works/WorkDetail';
 import HomeComic from './components/next/HomeComic';
@@ -135,6 +136,7 @@ export const AppContent: React.FC = () => (
         <Route path="/articles/google-business-profile-owner-transfer" element={<ArticleGoogleBusinessProfileOwner />} />
         <Route path="/articles/it-asset-inventory-sme" element={<ArticleItAssetInventory />} />
         <Route path="/articles/office-wifi-security" element={<ArticleOfficeWifiSecurity />} />
+        <Route path="/articles/kintone-vs-excel" element={<ArticleKintoneVsExcel />} />
         <Route path="/works" element={<WorksIndex />} />
         <Route path="/works/:slug" element={<WorkDetail />} />
         <Route path="/lp/josys-rescue" element={<JosysRescue />} />
