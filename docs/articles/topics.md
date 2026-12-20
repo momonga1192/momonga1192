@@ -35,7 +35,6 @@
 
 | slug | タグ | 仮タイトル（地域名なし） | 狙う検索語 |
 |---|---|---|---|
-| domain-ownership-check | Web制作 | 自社ドメインの名義と更新先を確かめる方法 | ドメイン 名義 確認 / ドメイン 移管 制作会社 |
 | genai-excel-formulas | 生成AI | 生成AIにExcelの関数やマクロを作ってもらうコツ | ChatGPT Excel 関数 作成 / マクロ 生成AI |
 | website-renewal-keep-search-ranking | Web制作 | ホームページのリニューアルで検索順位を落とさない手順 | リニューアル SEO 注意点 / リダイレクト 設定 |
 | manufacturing-defect-visualization | データ活用 | 製造現場の不良を見える化する | 不良率 見える化 / 製造業 データ活用 |
@@ -76,3 +75,4 @@
 | it-asset-inventory-sme | 情シス代行 | IT資産管理台帳の作り方（少人数の会社向け） | 2026-12-10 |
 | office-wifi-security | 情シス代行 | 社内Wi-Fiのセキュリティ設定（少人数の会社向け） | 2026-12-14 |
 | kintone-vs-excel | データ活用 | kintoneとExcelの使い分け（移行の判断のしかた） | 2026-12-17 |
+| domain-ownership-check | Web制作 | 自社ドメインの名義と更新先を確かめる方法 | 2026-12-21 |

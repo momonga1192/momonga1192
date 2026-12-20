@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: '自社ドメインの名義と更新先を確かめる方法',
+    description: 'ドメインの名義を登録者・登録会社・管理画面の3つで考える見方、WHOISとICANN Lookupで確かめる5つの手順、確認表、制作会社の名義だったときの直し方、移管の注意、期限切れの扱いをまとめました。',
+    href: '/articles/domain-ownership-check',
+    published: '2026-12-21',
+    tag: 'Web制作'
+  },
+  {
     title: 'kintoneとExcelの使い分け（移行の判断のしかた）',
     description: 'kintoneとExcelの違い、Microsoft 365の共同編集で足りる場面、kintoneへ移すかを決める5つの目安、料金とコースの選び方、Excelの表を読み込む前の準備と上限、移したあともExcelを使う場面をまとめました。',
     href: '/articles/kintone-vs-excel',
