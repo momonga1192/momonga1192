@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: '生成AIにExcelの関数やマクロを作ってもらうコツ',
+    description: '関数とマクロの選び方、うまく作ってもらう5つのコツ、そのまま使える指示文の例、答えを確かめるためのデータ、マクロを動かす前の点検表、会社で決めておくことをまとめました。',
+    href: '/articles/genai-excel-formulas',
+    published: '2026-12-24',
+    tag: '生成AI'
+  },
+  {
     title: '自社ドメインの名義と更新先を確かめる方法',
     description: 'ドメインの名義を登録者・登録会社・管理画面の3つで考える見方、WHOISとICANN Lookupで確かめる5つの手順、確認表、制作会社の名義だったときの直し方、移管の注意、期限切れの扱いをまとめました。',
     href: '/articles/domain-ownership-check',

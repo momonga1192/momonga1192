@@ -32,6 +32,7 @@ import ArticleItAssetInventory from './components/articles/ArticleItAssetInvento
 import ArticleOfficeWifiSecurity from './components/articles/ArticleOfficeWifiSecurity';
 import ArticleKintoneVsExcel from './components/articles/ArticleKintoneVsExcel';
 import ArticleDomainOwnershipCheck from './components/articles/ArticleDomainOwnershipCheck';
+import ArticleGenaiExcelFormulas from './components/articles/ArticleGenaiExcelFormulas';
 import WorksIndex from './components/works/WorksIndex';
 import WorkDetail from './components/works/WorkDetail';
 import HomeComic from './components/next/HomeComic';
@@ -139,6 +140,7 @@ export const AppContent: React.FC = () => (
         <Route path="/articles/office-wifi-security" element={<ArticleOfficeWifiSecurity />} />
         <Route path="/articles/kintone-vs-excel" element={<ArticleKintoneVsExcel />} />
         <Route path="/articles/domain-ownership-check" element={<ArticleDomainOwnershipCheck />} />
+        <Route path="/articles/genai-excel-formulas" element={<ArticleGenaiExcelFormulas />} />
         <Route path="/works" element={<WorksIndex />} />
         <Route path="/works/:slug" element={<WorkDetail />} />
         <Route path="/lp/josys-rescue" element={<JosysRescue />} />
