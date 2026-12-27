@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: 'ホームページのリニューアルで検索順位を落とさない手順',
+    description: '検索順位が落ちる4つの原因、URLを変えるかの判断、新旧URLの対応表と301リダイレクトを含む7つの手順、公開前後のチェックリスト、制作会社への確認の文例、順位が下がったときの調べ方をまとめました。',
+    href: '/articles/website-renewal-keep-search-ranking',
+    published: '2026-12-28',
+    tag: 'Web制作'
+  },
+  {
     title: '生成AIにExcelの関数やマクロを作ってもらうコツ',
     description: '関数とマクロの選び方、うまく作ってもらう5つのコツ、そのまま使える指示文の例、答えを確かめるためのデータ、マクロを動かす前の点検表、会社で決めておくことをまとめました。',
     href: '/articles/genai-excel-formulas',
