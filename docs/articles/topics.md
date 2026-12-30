@@ -35,7 +35,6 @@
 
 | slug | タグ | 仮タイトル（地域名なし） | 狙う検索語 |
 |---|---|---|---|
-| manufacturing-defect-visualization | データ活用 | 製造現場の不良を見える化する | 不良率 見える化 / 製造業 データ活用 |
 | genai-internal-manual | 生成AI | 生成AIで社内マニュアルを作る | 生成AI マニュアル作成 / 手順書 AI |
 | contact-form-spam-measures | Web制作 | ホームページの問い合わせフォームの迷惑送信対策 | 問い合わせフォーム スパム 対策 / 営業メール 防ぐ |
 | excel-data-tidy-tips | データ活用 | 集計しやすいExcelの表の作り方 | Excel 集計しやすい表 / データ 整理 ルール |
@@ -76,3 +75,4 @@
 | domain-ownership-check | Web制作 | 自社ドメインの名義と更新先を確かめる方法 | 2026-12-21 |
 | genai-excel-formulas | 生成AI | 生成AIにExcelの関数やマクロを作ってもらうコツ | 2026-12-24 |
 | website-renewal-keep-search-ranking | Web制作 | ホームページのリニューアルで検索順位を落とさない手順 | 2026-12-28 |
+| manufacturing-defect-visualization | データ活用 | 製造現場の不良率を見える化する5つの手順 | 2026-12-31 |

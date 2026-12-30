@@ -7,6 +7,13 @@ import { serviceByName, services } from '../next/theme';
 
 export const articles = [
   {
+    title: '製造現場の不良率を見える化する5つの手順',
+    description: '不良の数え方の決め方、検査数と不良を分けたExcelの記録表、製品別・月別の不良率を出す式、推移グラフとパレート図の使い分け、毎月の見直し方、Power BIに移す目安をまとめました。',
+    href: '/articles/manufacturing-defect-visualization',
+    published: '2026-12-31',
+    tag: 'データ活用'
+  },
+  {
     title: 'ホームページのリニューアルで検索順位を落とさない手順',
     description: '検索順位が落ちる4つの原因、URLを変えるかの判断、新旧URLの対応表と301リダイレクトを含む7つの手順、公開前後のチェックリスト、制作会社への確認の文例、順位が下がったときの調べ方をまとめました。',
     href: '/articles/website-renewal-keep-search-ranking',
